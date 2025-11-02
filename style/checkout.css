@@ -1,0 +1,230 @@
+.curincy{
+    
+    background-color:rgb(255, 255, 255);
+max-width: 100%;
+transition: 0.5s;
+
+}
+.total-price{
+    color: rgb(82, 81, 81);
+    font-size: 13px;
+    font-weight: bold;
+ margin-bottom: 10px;
+
+}
+.line-cart{
+    height: 1px;
+    width: 100%;
+    background-color: rgb(199, 199, 199);
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.add-copins-1{
+    background-color: white;
+    width: 100%;
+    height: 60px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    border: none;
+    cursor: pointer;
+   
+}
+.errow-search{
+    transition: 0.5s ease;
+    height: 20px;
+    transform: rotate(180deg);
+
+}
+.errow-search.active{
+    transform: rotate(0deg);
+    
+}
+
+
+.input-copin{
+  width: 180px;
+    height: 30px;
+    padding-left: 10px;
+    border: 0.15px solid gray;
+    border-radius: 5px;
+    z-index: 0;
+}
+.add-copins{
+    margin-left: 10px;
+    background-color:  #8A2851;
+    color: white;
+    border: 1px solid #8A2851;
+    padding: 7px 15px ;
+    font-size: 15px;
+    border-radius:20px ;
+    cursor: pointer;
+
+}
+
+.copin-hidden{
+ 
+   margin-top: -50px;
+    z-index: 0;
+    display:none ;
+ transition: 1s;
+}
+.copin-hidden.active{
+     margin-top: 10px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+  
+}
+
+.estimate-total{
+    font-size: 17px;
+    font-weight: 600;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    
+}
+.shipping-calculation{
+    font-size: 13px;
+}
+.checkout0-biuttion{
+    background-color: #8A2851;
+ color: white;
+ padding: 8px 20px;
+font-size: 18px;
+border: 1px solid #8A2851;
+border-radius: 20px;
+cursor: pointer;
+
+}
+.div-1-1-1-1-1-1-1-1{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.cart-information{
+     max-width: 100%;
+
+}
+.infp-pick{
+    width: 80px;
+}
+
+.info{
+    display: flex;
+    flex-direction: row;
+   
+}
+.infp-pick{
+    
+    width: 80px;
+    display: inline-block;
+    margin-right: 10px;
+}
+.img-info{
+    width: 100%;
+    display: inline-block;
+    margin-top: 5px;
+    
+}
+.all-info{
+    display: inline-block;
+}
+
+.info-name{
+    font-size: 18px;
+  margin-bottom: 10px;
+}
+.info-noline-price{
+    display: inline-block;
+    margin-left: 10px;
+    font-size: large;
+}
+.info-live-price{
+    display: inline-block;
+    text-decoration:line-through;
+    color: rgb(90, 89, 89);
+    font-size: 16px;
+
+}
+.info-save{
+margin-top: 10px;
+border: 1px solid #8A2851;
+display: inline-block;
+padding: 2px 4px;
+border-radius: 5px;
+color: #8A2851;
+}
+.info-size{
+font-size: 13px;
+margin-top: 15px;
+margin-bottom: 15px;
+margin-left: 15px;
+}
+.info-quantity{
+color: #8A2851;
+font-size: 18px;
+margin-bottom: 10px;
+}
+
+.info-remove-itoms{
+text-decoration: underline;
+font-size: 14px;
+cursor: pointer;
+transition: 0.5s;
+color: black;
+}
+.info-remove-itoms:hover{
+color: #8A2851;
+}
+.main-grid-info{
+        max-width: 700px;
+        margin-top: 150px;
+       margin-left: auto;
+       margin-right: auto;
+     padding-left: 20px;
+     padding-right: 20px;
+   }
+
+@media(min-width:1000px){
+    .main-grid-info{
+        display: grid;
+        grid-template-columns: 1fr 350px;
+
+        margin-top: 150px;
+       max-width: 1000px;
+       margin-left: auto;
+       margin-right: auto;
+      
+
+   }
+   .curincy{
+margin-left: 60px;
+ 
+   }
+.cart-information{
+     max-width: 650px
+
+}
+
+}
+
+.shiping-cs{
+    display:inline-block ;
+}
+.cssss{
+    color: #8A2851;
+    font-size: 16px;
+}
+
+
+
